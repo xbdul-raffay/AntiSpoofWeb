@@ -124,7 +124,7 @@ Make sure the filenames match the paths configured in the backend.
 Start the backend from the project directory:
 
 ```powershell
-python backend/app.py
+python main.py
 ```
 
 The backend will start on the configured local host and port.
